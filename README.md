@@ -38,9 +38,9 @@ The build is not published for download here. Message me on WhatsApp for a seria
 
 ## Screenshots
 
-![ChatixPro Sender first run: the licence line, the QR code that links the phone, and the setup steps](docs/screenshots/01-setup-and-licence.png)
+![ChatixPro Sender first run: the licence line, the phone-linking step with the QR hidden, and the setup steps](docs/screenshots/01-setup-and-licence.png)
 
-*First run: the licence line at the top, the QR code that links the phone, and the setup steps in order.*
+*First run: the licence line at the top, the phone-linking step with the QR hidden, and the setup steps in order.*
 
 ## More
 
@@ -52,3 +52,4 @@ The build is not published for download here. Message me on WhatsApp for a seria
 ---
 
 Developed by **Ahmed El Sayed** - SaaS developer, AI automation.
+
